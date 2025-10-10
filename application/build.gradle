@@ -106,6 +106,10 @@ dependencies {
 
     annotationProcessor 'com.github.therapi:therapi-runtime-javadoc-scribe'
 
+    // H2 Database - compileOnly for TCP Server in dev mode
+    compileOnly 'com.h2database:h2'
+    runtimeOnly 'com.h2database:h2'
+
     // webjars
     runtimeOnly 'org.webjars.npm:jsencrypt:3.3.2'
     runtimeOnly 'org.webjars.npm:normalize.css:8.0.1'

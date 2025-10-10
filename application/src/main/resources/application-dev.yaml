@@ -2,9 +2,17 @@ server:
   port: 8090
 
 spring:
+  r2dbc:
+    url: r2dbc:h2:file:///${halo.work-dir}/db/halo-next?MODE=MySQL
   output:
     ansi:
       enabled: always
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+      settings:
+        web-allow-others: true
   thymeleaf:
     cache: false
   web:
